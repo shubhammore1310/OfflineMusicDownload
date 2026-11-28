@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Music Downloader</string>
+    <string name="navigation_home">Home</string>
+    <string name="navigation_library">My Music</string>
+    <string name="navigation_settings">Settings</string>
+
+    <!-- Home screen -->
+    <string name="home_title">Music Downloader</string>
+    <string name="home_subtitle">Your music, made simple</string>
+    <string name="home_instruction">Paste a link to audio you are allowed to download.</string>
+    <string name="home_url_hint">https://example.com/audio.mp3 or https://youtu.be/...</string>
+    <string name="home_action_check_link">Check link</string>
+    <string name="home_action_download">Download audio</string>
+    <string name="home_action_cancel">Cancel</string>
+    <string name="home_action_download_another">Download another link</string>
+    <string name="home_action_retry">Retry</string>
+    <string name="home_helper_text">You can paste a link copied from another app. Supports YouTube, SoundCloud, Vimeo, Bandcamp, and direct audio links.</string>
+    <string name="home_validation_valid">Valid URL format</string>
+    <string name="home_validation_invalid">Please enter a valid HTTP or HTTPS URL</string>
+    <string name="home_validation_empty">Please enter a URL</string>
+    <string name="home_status_resolving">Connecting to audio source…</string>
+    <string name="home_status_fetching_metadata">Fetching video information…</string>
+    <string name="home_status_processing">Saving to Music library…</string>
+    <string name="home_status_completed">Saved to Music library!</string>
+    <string name="home_status_cancelled">Download was cancelled.</string>
+    <string name="home_metadata_ready">Select format and tap Download</string>
+    <string name="home_select_format">Select audio format:</string>
+    <string name="home_download_progress_known">Downloaded %1$s of %2$s</string>
+    <string name="home_download_progress_unknown">Downloaded %1$s</string>
+
+    <!-- Error messages -->
+    <string name="error_invalid_url">Invalid URL. Please enter a valid HTTP or HTTPS link.</string>
+    <string name="error_http_status">Server returned error (HTTP %1$d). The link may not be a direct audio file.</string>
+    <string name="error_not_audio_content">The URL returned an error page instead of audio. Only direct audio links are supported.</string>
+    <string name="error_empty_file">Downloaded file is empty. The link may not be a valid audio source.</string>
+    <string name="error_file_too_small">Downloaded file is too small (%1$s). It appears to be an error page, not audio.</string>
+    <string name="error_storage_write">Failed to save file to Music library. Check storage permissions and space.</string>
+    <string name="error_unsupported_format">Unsupported audio format. Only MP3, M4A, AAC, WAV, OGG, and FLAC are supported.</string>
+
+    <!-- Library screen -->
+    <string name="library_empty_title">No songs yet</string>
+    <string name="library_empty_subtitle">Songs you save will appear here.</string>
+
+    <!-- Settings screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_audio_format_title">Preferred audio format</string>
+    <string name="settings_audio_format_summary">MP3, 320 kbps (when conversion is needed)</string>
+    <string name="settings_quality_note">Note: 320 kbps cannot improve a lower-quality source. The original audio is preserved when already suitable.</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_url_field">Audio link input field</string>
+    <string name="accessibility_check_button">Check if link is valid</string>
+    <string name="accessibility_navigation_home">Home tab</string>
+    <string name="accessibility_navigation_library">My Music tab</string>
+    <string name="accessibility_navigation_settings">Settings tab</string>
+</resources>
